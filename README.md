@@ -1,47 +1,28 @@
-# Support
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X71Z3G55)
+# 💫 About Me:
+I'm Anonypos
 
-# Anonypos  
-### Offensive Security • Low-Level Development • Payload Engineering
 
----
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/KgphBdYJ4) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/anes.__.hammouche) 
 
-## 🕳️ What I Actually Do
-- Analyze how systems break, not how they “should” work  
-- Develop advanced payloads that bypass filters, CSP, WAFs, and WordPress protections  
-- Build offensive tools in C, Python, and JavaScript  
-- Study memory, stack frames, heap behavior, pointer flows, and binary logic  
-- Reverse-engineer behavior using debugging, tracing, and flow analysis  
-- Build private pentest labs to test exploitation ideas and edge cases  
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Anonypos-dz&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Anonypos-dz&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Anonypos-dz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Anonypos-dz&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-## 🧠 Strong Skills
-- Advanced XSS bypass engineering (polyglots, 0-context, sneaky vectors)  
-- WordPress pentesting (plugin logic abuse, sanitization failure mapping)  
-- Low-level C programming (pointers, memory, sockets, structs)  
-- Python automation (scanners, payload generators, parsing tools)  
-- Debugging logic (breakpoints, flow tracing, input influence mapping)  
-- Front-end logic for hacking dashboards and tooling (JS)  
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Anonypos-dz&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🔥 Notable Creations
-- **XSS Payload Arsenal** → custom WordPress/WAF bypass vectors  
-- **UTF-8 Repair Tool** → fixes corrupted encodings in whole projects  
-- **JS Music Player** → animations, playlist engine, dynamic UI  
-- **C Socket Playground** → networking & memory experimentation  
-- **Private Exploit Labs** → controlled environments for payload testing  
+  ## 💰 You can help me by Donating
+  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Anonypos) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/anonypos) 
 
----
-
-## 🧩 Mindset
-- Break the system to understand it  
-- Build tools that give real advantage  
-- No guessing, only reasoning  
-- Precision > speed  
-
----
-
-## 🐺 Signature
-> **“If I can’t break it, I don’t understand it yet.”**
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
